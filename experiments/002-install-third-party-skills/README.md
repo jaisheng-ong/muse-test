@@ -1,4 +1,4 @@
-# 005 — Installing third-party Agent Skills into Muse
+# 002 — Installing third-party Agent Skills into Muse
 
 **Date:** 2026-12-01
 **Type:** Integration

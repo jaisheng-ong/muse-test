@@ -23,3 +23,4 @@ This repository is where I try out Muse's capabilities in practice: handing off 
 | ---- | ---------- | ------- |
 | 2026-10-18 | REA vs IDA Official research | Notes in `experiments/001-rea-vs-ida-official/` |
 | 2026-12-01 | Installing third-party Agent Skills into Muse | Notes in `experiments/005-install-third-party-skills/` |
+| 2026-12-12 | Weekly GitHub trending digest | Notes in `experiments/003-github-trending-digest/` |

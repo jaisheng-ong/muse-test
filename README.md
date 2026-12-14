@@ -10,6 +10,7 @@ This repository is where I try out Muse's capabilities in practice: handing off 
 
 - `experiments/` — one folder per experiment, each with its own write-up
 - Each experiment documents the goal, what was tried, and what was learned
+- `experiments/next-steps/` — ideas for potential next experiments, not started yet
 
 ## Running an experiment
 
